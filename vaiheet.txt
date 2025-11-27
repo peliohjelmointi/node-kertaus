@@ -16,3 +16,9 @@
 13) lisätään welcome-(ejs)muuttuja index.ejs -tiedostoon
 14) renderöidään index-view (index.ejs) ja asetetaan sivun 
    welcome-muuttujaan welcomeText-muuttuja
+--------------------NODEMON TEHTÄVÄ-------------------------
+1) npm install nodemon ->asennetaan nodemon-moduuli
+2) muokataan package.json -tiedostoa, lisätään scripts-kohtaan
+   start-komento (jotta voidaan käyttää npm start).
+   Olemassa oleva test-rivi (npm test-komento) voidaan nyt poistaa
+   
