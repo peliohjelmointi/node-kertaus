@@ -1,3 +1,4 @@
+// -- harjoitus 1.1
 1) npm init (enter joka kohtaan) ->luo package.json -tiedoston
 2) npm install express ->asentaa express-moduulin
 3) luodaan app.js -tiedosto
@@ -6,3 +7,12 @@
 5) asetetaan app kuuntelemaan jotain porttia, esim. porttia 3000
 6) Testataan, että ohjelma käynnistyy (aja node app.js)
 7) Luodaan GET / -reitti, tulostetaan sivulle tekstiä
+// -- harjoitus 1.2
+8) npm install ejs ->asennetaan ejs-moduuli
+9) app.use:n avulla asetetaan app käyttämään ejs:ää
+10) luodaan const welcomeText -muuttuja
+11) luodaan views-kansio, jonne ejs-tiedoston sijoitetaan
+12) luodaan index.ejs -tiedosto views-kansioon(kuten .html,mutta.ejs)
+13) lisätään welcome-(ejs)muuttuja index.ejs -tiedostoon
+14) renderöidään index-view (index.ejs) ja asetetaan sivun 
+   welcome-muuttujaan welcomeText-muuttuja
