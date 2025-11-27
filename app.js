@@ -13,7 +13,13 @@ app.get('/', (req,res)=>{
     res.render('index',{welcome:welcomeText})//14
 }) 
 
- 
+app.get('/hakukone',(req,res)=>{
+    
+    res.redirect('https://www.google.com')
+})
+
+
+
 app.listen(port,()=>{
     console.log(`Serveri pyörii portissa ${port}`)
 })  //5
